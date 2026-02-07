@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EmployeePro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-cover bg-fixed bg-black/20 min-h-screen" style="background-image: url('33.avif');">
+
+  <!-- Navbar -->
+  <header>
+    <nav>
+      <ul class="flex items-center justify-end space-x-16 text-2xl mt-3 mr-8 text-blue-950">
+        <li class="mr-auto ml-8 font-extrabold font-mono text-3xl px-4 py-2 bg-white/20 rounded-2xl hover:bg-white/40 shadow-2xl">
+          EMPLOYEE PRO
+        </li>
+        <li class="hover:text-blue-400 font-serif"><a href="home.html">Home</a></li>
+        <li class="hover:text-blue-400 font-serif"><a href="index.html">Employees</a></li>
+        <li class="hover:text-blue-400 font-serif"><a href="#">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Section -->
+  <main class="container mx-auto p-6">
+    <h2 class="text-2xl font-semibold font-mono mb-4 text-blue-950 mt-12">EMPLOYEES ON LIST</h2>
+    <ul id="employee-list" class="space-y-2 bg-blue-200 p-4 rounded-lg shadow-lg"></ul>
+
+    <h3 class="text-xl font-semibold mt-16 text-blue-950 font-mono">ADD AN EMPLOYEE</h3>
+    <form id="employee-form" class="space-y-4 bg-blue-300 p-4 rounded-lg shadow-lg">
+      <input type="text" id="name" placeholder="Name" class="border p-2 w-full rounded">
+      <input type="text" id="role" placeholder="Role" class="border p-2 w-full rounded">
+      <button type="submit" class="bg-gray-700 text-white px-4 py-2 rounded hover:bg-gray-600">Add</button>
+    </form>
+  </main>
+
+  <script src="app.js"></script>
+  <footer class=" w-full mt-12 bottom-0 fixed">
+    <h1 class="text-xl text-center font-serif font-extralight bg-black/20">DINU DG AUTHOR @7799</h1>
+  </footer>
+  
+</body>
+</html>
+
+<!--//http://localhost:5000/api/employees
+//open liveserver for website-->
